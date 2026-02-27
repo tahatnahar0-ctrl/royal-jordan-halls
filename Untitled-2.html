@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Book luxury wedding halls in Jordan. Browse venues in Amman, Irbid, Aqaba and Dead Sea. Hall owners can submit their halls.">
+<title>Royal Jordan Wedding Halls</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0f172a;
+color:#fff;
+line-height:1.6;
+}
+
+header{
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#0b1220;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+header h1{
+font-family:'Playfair Display',serif;
+color:#d4af37;
+font-size:1.6rem;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#d4af37;
+}
+
+.hero{
+min-height:85vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=80')
+center/cover no-repeat;
+padding:40px;
+}
+
+.hero h2{
+font-size:3rem;
+font-family:'Playfair Display',serif;
+color:#f8f5f0;
+margin-bottom:20px;
+}
+
+.hero p{
+color:#ddd;
+}
+
+.section{
+padding:80px 10%;
+}
+
+.section h2{
+font-family:'Playfair Display',serif;
+margin-bottom:40px;
+color:#d4af37;
+text-align:center;
+font-size:2rem;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:#111827;
+border-radius:15px;
+overflow:hidden;
+transition:0.3s;
+box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.card-content h3{
+color:#d4af37;
+margin-bottom:10px;
+}
+
+.card-content p{
+margin-bottom:6px;
+color:#ccc;
+}
+
+button{
+background:#d4af37;
+color:#000;
+padding:12px 22px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-weight:600;
+transition:0.3s;
+margin-top:10px;
+}
+
+button:hover{
+background:#b9922f;
+}
+
+form{
+background:#111827;
+padding:30px;
+border-radius:15px;
+max-width:600px;
+margin:auto;
+box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+form input, form textarea{
+width:100%;
+padding:12px;
+margin:12px 0;
+border-radius:8px;
+border:none;
+font-family:'Poppins',sans-serif;
+}
+
+form textarea{
+resize:none;
+height:120px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#0b1220;
+margin-top:60px;
+color:#aaa;
+}
+
+@media(max-width:768px){
+.hero h2{
+font-size:2.2rem;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Royal Jordan Halls</h1>
+<nav>
+<a href="#halls">Halls</a>
+<a href="#book">Book</a>
+<a href="#owners">For Owners</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h2>Book The Perfect Wedding Hall In Jordan</h2>
+<p>Luxury venues across Amman, Irbid, Aqaba & Dead Sea</p>
+</div>
+</section>
+
+<section class="section" id="halls">
+<h2>Featured Wedding Halls</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1200&q=80">
+<div class="card-content">
+<h3>Amman Royal Hall</h3>
+<p>Capacity: 600 Guests</p>
+<p>Starting from 9,000 JOD</p>
+<button type="button">Book Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=1200&q=80">
+<div class="card-content">
+<h3>Dead Sea Luxury Resort</h3>
+<p>Capacity: 800 Guests</p>
+<p>Starting from 15,000 JOD</p>
+<button type="button">Book Now</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="book">
+<h2>Book Your Date</h2>
+<form action="#" method="POST">
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email Address" required>
+<input type="date" required>
+<input type="number" placeholder="Number of Guests" min="50" required>
+<textarea placeholder="Additional Notes"></textarea>
+<button type="submit">Submit Booking</button>
+</form>
+</section>
+
+<section class="section" id="owners">
+<h2>Hall Owners – Add Your Hall</h2>
+<form action="#" method="POST">
+<input type="text" placeholder="Hall Name" required>
+<input type="text" placeholder="City (Amman, Irbid, Aqaba...)" required>
+<input type="number" placeholder="Guest Capacity" min="50" required>
+<input type="number" placeholder="Starting Price (JOD)" required>
+<textarea placeholder="Hall Description"></textarea>
+<input type="url" placeholder="Image URL">
+<button type="submit">Submit Hall</button>
+</form>
+</section>
+
+<footer>
+© 2026 Royal Jordan Wedding Halls | Premium Wedding Booking Platform
+</footer>
+
+</body>
+</html>
